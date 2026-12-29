@@ -1,0 +1,6 @@
+output/
+kit/
+kit.tar.gz
+kit.zip
+kit.headers
+__pycache__/
